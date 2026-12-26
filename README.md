@@ -1,6 +1,6 @@
 # Robot Dog vs Stairs
 
-The complete code from the RoboFeat video **"Robot Dog vs Stairs: How Steep Is Too Steep?"**
+The complete code from the RoboFeat video **"Make a Robot Dog Climb Stairs | Webots Python Tutorial"**
 A simulated Spot robot dog climbs stairs in the free simulator Webots, with one Python file.
 
 ## What you need
